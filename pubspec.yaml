@@ -1,0 +1,22 @@
+name: app_permissions
+description: "Centralized permission management system with automatic requests, status tracking, rationale dialogs, and graceful degradation."
+version: 1.0.0
+homepage: https://github.com/mixin27/app_permissions
+issue_tracker: https://github.com/mixin27/app_permissions/issues
+
+environment:
+  sdk: ^3.10.4
+  flutter: ">=1.17.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  permission_handler: ^12.0.1
+  app_settings: ^7.0.0
+  app_storage: ^1.0.0
+  shared_preferences: ^2.5.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
