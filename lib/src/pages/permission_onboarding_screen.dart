@@ -91,10 +91,7 @@ class _PermissionOnboardingScreenState extends State<PermissionOnboardingScreen>
     setState(() => _isRequesting = true);
 
     try {
-      final results = await PermissionService.instance.requestGroup(
-        group,
-        context: context,
-      );
+      final results = await PermissionService.instance.requestGroup(group);
 
       if (!mounted || _isCompleting) return;
 

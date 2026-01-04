@@ -231,9 +231,8 @@ class PermissionService {
 
   /// Request all permissions in a group
   Future<Map<AppPermission, PermissionResult>> requestGroup(
-    PermissionGroup group, {
-    BuildContext? context,
-  }) async {
+    PermissionGroup group,
+  ) async {
     return await requestPermissions(group.permissions);
   }
 

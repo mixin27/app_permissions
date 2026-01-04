@@ -110,7 +110,6 @@ class _PermissionGroupCardState extends State<PermissionGroupCard>
     try {
       final results = await PermissionService.instance.requestGroup(
         widget.group,
-        context: context,
       );
 
       final allGranted = results.values.every((r) => r.isGranted);

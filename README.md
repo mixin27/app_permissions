@@ -15,6 +15,8 @@ Centralized permission management system with automatic requests, status trackin
 - **Educational UI** - Show permission benefits before requesting
 - **Analytics Ready** - Built-in logging for permission grant/denial tracking
 
+> Please see [permission_handler](https://pub.dev/packages/permission_handler) for setup instructions of permissions on a specific platform.
+
 ## Installation
 
 Add to your `pubspec.yaml`:
@@ -127,7 +129,6 @@ Pre-defined permission groups for common features:
 // Media permissions (camera + microphone + photos)
 final results = await PermissionService.instance.requestGroup(
   PermissionGroups.media,
-  context: context,
 );
 
 // Available groups:
@@ -320,7 +321,6 @@ PermissionGroupCard(
   onToggle: () async {
     await PermissionService.instance.requestGroup(
       PermissionGroups.media,
-      context: context,
     );
   },
 )
@@ -434,7 +434,6 @@ Future<void> recordVideoAssignment() async {
   // Request all media permissions
   final results = await PermissionService.instance.requestGroup(
     PermissionGroups.media,
-    context: context,
   );
 
   final allGranted = results.values.every((r) => r.isGranted);
@@ -732,7 +731,6 @@ await PermissionService.instance.requestPermission(AppPermission.photos);
 // ✅ GOOD - Use permission group
 await PermissionService.instance.requestGroup(
   PermissionGroups.media,
-  context: context,
 );
 ```
 
